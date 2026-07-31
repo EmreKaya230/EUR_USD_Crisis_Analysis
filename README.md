@@ -14,7 +14,7 @@ from 2007 to 2026 using real financial data from Alpha Vantage API.
 ## Key Findings
 1. During crisis periods, USD strengthens as investors seek safe haven assets
 2. The Ukraine-Russia War was the only crisis to break EUR/USD parity (0.95)
-3. Europe's energy dependence is its biggest vulnerability — but improving
+3. Europe's energy dependence is its biggest vulnerability but improving
 4. Volatility ratio is a leading indicator of crisis severity
 
 ## Dashboard
@@ -26,9 +26,15 @@ from 2007 to 2026 using real financial data from Alpha Vantage API.
 ## Project Structure
 
 financial_analysis.ipynb  # Main analysis notebook
+
 eur_usd_monthly.csv       # Monthly average data
+
 eur_usd_crisis.csv        # Crisis period data
+
 eur_usd_volatility.csv    # Volatility data
+
 eur_usd_covid.csv         # COVID analysis data
+
 eur_usd_ukraine.csv       # Ukraine-Russia analysis data
+
 eur_usd_hormuz.csv        # Hormuz crisis data
