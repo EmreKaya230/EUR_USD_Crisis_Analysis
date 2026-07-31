@@ -9,7 +9,7 @@ from 2007 to 2026 using real financial data from Alpha Vantage API.
 
 **PostgreSQL** Data storage and SQL queries
 
-**Alpha Vantage API** Real-time financial data
+**Alpha Vantage API** Real time financial data
 
 **Tableau Public** Interactive dashboard
 
